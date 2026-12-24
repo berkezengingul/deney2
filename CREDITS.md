@@ -2,15 +2,13 @@
 
 ## 3D models
 
-Fallow deer (`models/buck.glb`, `models/doe.glb`, `models/fawn.glb` and their `_low` copies) are
-built on the following base model, then posed, fused, smoothed and repainted as fallow deer in
-Blender; the buck's palmate antlers and every eye are our own.
+The animals were generated with AI tools through fal, each from a reference picture made with
+Nano Banana 3, then cleaned, cut down, recoloured where needed and baked by us in Blender:
 
-| Model | Author | Source | Licence |
-|---|---|---|---|
-| Deer (Animated Animal Pack) | Quaternius | https://poly.pizza/m/T6Cs7tmMHJ | CC0 1.0 (public domain) |
+- Tripo H3.1: lion, fallow deer (buck, doe, fawn), mouse, toucan, fish, caterpillar, lizard, gecko,
+  frog and tick. The buck's palmate antlers are our own.
+- Meshy 6: hyena, hen, red fox, cat, rabbit, fennec, camel, gull, great tit and bee.
+- The butterflies' wings are cut from a picture made with Nano Banana 3; their bodies are our own.
 
-All other models in `models/` were made for this site in Blender.
-
-Reference photographs from Wikimedia Commons were used only to check proportions and colours;
-they are not part of this site.
+All other models in `models/` (plants, grounds, anemones, bacteria, *Paramecium*, town and coop) were
+made for this site in Blender. No third-party model is part of this site.
