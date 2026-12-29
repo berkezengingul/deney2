@@ -1,0 +1,1 @@
+var e=e=>ArrayBuffer.isView(e)&&!(e instanceof DataView);function t(e){let t=Object.getPrototypeOf(e),n=Array.isArray(e);if(t!==(n?Array.prototype:Object.prototype))return null;let r=Object.keys(e),i=Reflect.ownKeys(e).length;return(n?r.length!==e.length||i!==r.length+1:i!==r.length)?null:r}export{t as n,e as t};
